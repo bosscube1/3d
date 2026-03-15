@@ -1,0 +1,5 @@
+{
+  "name": "DimensionShift 3D Converter",
+  "description": "Convert 2D videos to 3D Anaglyph or SBS formats in real-time using WebGL. Features AI-powered scene analysis for optimal depth settings.",
+  "requestFramePermissions": []
+}
